@@ -1,0 +1,14 @@
+# Dependencies and build output
+.venv/
+node_modules/
+dist/
+
+# Python caches and local database
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Local environment settings
+.env
+.env.*
+!.env.example
