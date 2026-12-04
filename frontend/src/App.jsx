@@ -4,15 +4,18 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 import Navbar from '../components/Navbar.jsx'
-import Home from '../pages/Home.jsx'
+import Home from '../pages/home.jsx'
 import Footer from '../components/Footer.jsx'
 function App() {
   return (
-    <div className="App">
+    <div className="bg-black min-h-screen text-white p-10">
+      <div className="flex justify-between items-center mb-10">
+
       <Navbar />
       <Home /> 
       <Footer />
       
+    </div>
     </div>
   )
 }
